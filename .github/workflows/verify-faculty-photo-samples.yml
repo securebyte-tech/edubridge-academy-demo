@@ -1,0 +1,25 @@
+name: Verify sample faculty photos
+on:
+  push:
+    branches: [checks/faculty-photo-validation]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Inspect 11 stock portrait URLs
+        run: |
+          python3 - <<'PY'
+          import urllib.request
+          ids = ["photo-1500648767791-00dcc994a43e","photo-1507003211169-0a1dd7228f2d","photo-1560250097-0b93528c311a","photo-1519085360753-af0119f7cbe7","photo-1556157382-97eda2d62296","photo-1506794778202-cad84cf45f1d","photo-1539571696357-5a69c17a67c6","photo-1504593811423-6dd665756598","photo-1570295999919-56ceb5ecca61","photo-1566492031773-4f4e44671857","photo-1580489944761-15a19d654956"]
+          for pid in ids:
+            url="https://images.unsplash.com/"+pid+"?fm=jpg&fit=crop&w=400&h=520&q=70"
+            try:
+              req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"})
+              with urllib.request.urlopen(req,timeout=18) as r: data=r.read()
+              ok=data.startswith(bytes([255,216,255])) and len(data)>2000
+              print(("OK" if ok else "INVALID"),pid,len(data),flush=True)
+            except Exception as ex:print("FAILED",pid,str(ex),flush=True)
+          PY
