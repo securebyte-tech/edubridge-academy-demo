@@ -291,3 +291,15 @@ a,button{touch-action:manipulation}
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
   .academy-hero-photo-shell{transform:none}
 }
+
+/* Final readability adjustments after desktop/mobile screenshot review */
+.academy-hero-copy h1{font-size:clamp(44px,4.65vw,68px);letter-spacing:-.037em;line-height:1.125}
+.ac-explore-copy strong{font-size:13px;letter-spacing:0;word-spacing:.07em}
+.faculty-info-box h3{letter-spacing:-.016em;word-spacing:.03em}
+.ac-course-body h3,.ac-achiever-info h3{letter-spacing:-.018em}
+.academy-section-intro h2,.faculty-heading h2{letter-spacing:-.035em}
+.academy-hero-copy>p:not(.academy-hero-disclaimer){letter-spacing:0;word-spacing:.025em}
+@media(max-width:650px){
+  .academy-hero-copy h1{font-size:clamp(37px,9.7vw,50px);letter-spacing:-.026em;line-height:1.17}
+  .ac-explore-copy strong{font-size:12px}
+}
