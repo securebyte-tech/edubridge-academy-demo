@@ -1,0 +1,89 @@
+name: EduBridge Demo Quality Checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - style.css
+      - script.js
+      - .github/workflows/demo-qa.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: JavaScript syntax check
+        run: node --check script.js
+      - name: Verify page content and DOM identifiers
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          import re
+          html = Path('index.html').read_text()
+          css = Path('style.css').read_text()
+          js = Path('script.js').read_text()
+          class CheckHtml(HTMLParser):
+              void = {'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
+              def __init__(self):
+                  super().__init__()
+                  self.tags=[]
+                  self.issues=[]
+              def handle_starttag(self, tag, attrs):
+                  if tag not in self.void:
+                      self.tags.append(tag)
+              def handle_startendtag(self,tag,attrs):
+                  pass
+              def handle_endtag(self,tag):
+                  if tag not in self.tags:
+                      self.issues.append('unmatched close '+tag)
+                  elif self.tags[-1] == tag:
+                      self.tags.pop()
+                  else:
+                      self.issues.append('mismatched closing '+tag+'; most recent '+self.tags[-1])
+                      while self.tags and self.tags[-1]!=tag:
+                          self.tags.pop()
+                      if self.tags: self.tags.pop()
+          parser=CheckHtml()
+          parser.feed(html)
+          print('HTML tag issues:',parser.issues[:12], 'open tags:',parser.tags[-12:])
+          assert not parser.issues and not parser.tags, 'HTML nesting invalid'
+          ids=re.findall(r'\bid="([^"]+)"',html)
+          duplicates=sorted({x for x in ids if ids.count(x)>1})
+          assert not duplicates, 'Duplicate HTML IDs '+str(duplicates)
+          required=['programs','portal','faculty','achievers','noticeboard','contact','admissions','faqs','inquiryForm','inquiryGrade','inquiryPhone','inquiryMarks','courseDialog','portalDialog','whatsappDialog','demoClassDialog','floatingWhatsApp']
+          assert all(name in ids for name in required),'Missing required ID(s)'
+          assert html.count('class="course-card ac-course-card"') == 11, 'Expected 11 courses'
+          assert html.count('class="faculty-card"') == 8, 'Expected 8 teachers'
+          assert html.count('class="ac-achiever-card"') == 4, 'Expected 4 fictional achievers'
+          assert html.count('data-pdf="') == 3, 'Expected 3 resources'
+          refs=set(re.findall(r'document.getElementById\(\'([^\']+)\'\)',js))
+          assert refs.issubset(set(ids)), 'Broken JS ID references '+str(refs-set(ids))
+          assert css.count('{')==css.count('}'),'Unbalanced CSS braces'
+          print('PASS: HTML balanced, IDs present, 11 courses, 8 teachers, 4 results, PDFs and JS selectors.')
+          PY
+      - name: Test generated PDF structure
+        shell: bash
+        run: |
+          node <<'JS'
+          const fs = require('fs');
+          const vm = require('vm');
+          const js = fs.readFileSync('script.js','utf8');
+          const start=js.indexOf('function buildDemoPdf(');
+          const end=js.indexOf('function downloadDemoPdf(',start);
+          if(start<0 || end<0) throw new Error('PDF function missing');
+          const build=vm.runInNewContext(js.slice(start,end)+'\nbuildDemoPdf',{Blob});
+          (async ()=>{
+            const bytes=Buffer.from(await build('Demo Voucher', ['DEMO ONLY', 'Not Payable']).arrayBuffer());
+            if (!bytes.toString('ascii',0,8).startsWith('%PDF-1.4')) throw Error('Bad PDF header');
+            if (!bytes.toString('ascii').includes('startxref')) throw Error('Missing xref');
+            fs.writeFileSync('demo-check.pdf',bytes);
+            console.log('PASS: PDF bytes',bytes.length);
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          if command -v pdfinfo >/dev/null 2>&1; then pdfinfo demo-check.pdf | grep 'Pages: *1'; else echo 'pdfinfo unavailable; header + xref checked'; fi
