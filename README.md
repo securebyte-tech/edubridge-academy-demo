@@ -1,59 +1,53 @@
-# EduBridge Academy — Website Demo
+# EduBridge Academy — Full Academy Website Demo
 
-A responsive, static academy admissions landing-page demo designed for NexOrbit's portfolio. **EduBridge Academy is fictional** and not affiliated with Alpha Academy, Vital Academy, UNI Science Academy, Dr AQ Khan Academy, or Bright Star Academy.
+A modern, responsive **fictional academy** website created by NexOrbit for prospective academy clients. This project is a portfolio demonstration — **it is not an operating school, academy, registration system, fee portal, or admissions service**.
 
-## Get started
+Live demo: https://securebyte-tech.github.io/edubridge-academy-demo/
 
-1. Download and extract the ZIP.
-2. Open `index.html` in Chrome, Edge, or another modern browser. No build process or package installation is necessary.
-3. Preview at desktop and mobile screen widths.
-4. To publish to GitHub Pages, **create a new public repository** (for example `edubridge-academy-demo`), upload the files while preserving the `assets` folder, then go to **Settings → Pages → Deploy from a branch → main / (root) → Save**. Use the GitHub Pages URL for the demo; **do not** upload into NexOrbit's live site repository unless intentionally integrating it.
+## Eight feature areas
 
-## Files
+1. **Hero & calls to action:** Navy/gold theme, verified-loading stock classroom photo, *Apply Online* and *Book a Free Demo Class* buttons. Class booking generates a local preview only.
+2. **Courses & programs:** 11 example courses grouped under Matric, Intermediate, Entry Tests, and Languages & IT. Category tabs filter cards; each provides indicative duration, timing, syllabus previews and a request for official fee information.
+3. **Admission inquiry (demo):** Student name, applicant type, grade, marks, phone, chosen course and optional question. Native browser validation creates a local copyable inquiry **without sending, storing, transmitting, or saving the details**. Do not enter real personal information while testing.
+4. **Student / parent portal UI:** Click the fictional demo login to view sample attendance, weekly progress bars, report card, fee history, and a printable **sample PDF voucher with no payable amount**. There is no authentication or real school database.
+5. **Faculty showcase:** 8 fictional instructor profiles displayed 4 per row on desktop, 2 on tablets and 1 on phones. All names, qualifications, experience claims and teaching descriptions are fabricated examples; stock portrait images show unrelated people. There are **no real employee claims**.
+6. **Top achievers:** 4 fictional exam-result cards with illustrative stock photos. These images do not depict the named students; marks and percentages are entirely imaginary. Never represent these as real success stories.
+7. **Notices & resources:** Example batch/test notices and three **working sample PDF downloads** (revision notes, entry test practice paper and date sheet), generated in-browser with no third-party PDF library.
+8. **Contact & location:** A city-level Google Maps preview for Lahore, sample opening hours, social platform placeholders and a floating WhatsApp *preview* button. There is **no verified academy address or WhatsApp number**, and no real outgoing messages.
 
-- `index.html` — accessible content and page structure
-- `style.css` — all responsive styling
-- `script.js` — mobile menu, program filters, program selection, and inquiry preview
-- `assets/favicon.svg` — locally hosted illustrated favicon
-- The Faculty section loads eight verified-loading illustrative Unsplash stock portraits as examples. These are not photos of academy staff.
+## Quick start
 
-## Functional interactions
+Open `index.html` in a recent desktop or mobile browser. The site uses plain HTML, CSS and JavaScript; no build step is required. The demo is deployed with GitHub Pages on the `main` branch.
 
-- Navigation links and mobile hamburger menu
-- Course category filters (`All`, `School`, `Intermediate`, `Entry tests`)
-- Faculty showcase with eight fictional subject profiles, illustrative stock portraits and unverified qualification/experience placeholders
-- Course-specific inquiry buttons auto-select the correct course
-- Required-field validation and an inquiry preview modal
-- Copy-to-clipboard button (with a local-file fallback)
-- FAQs using native accessible `<details>` elements
+Files:
+- `index.html` — accessible content and all sample UI sections.
+- `style.css` — responsive typography, cards, dark/navy and amber/gold visual design.
+- `script.js` — menus, course filters, dialogs, local-only previews and sample PDF generation.
+- `assets/favicon.svg` — local illustrated favicon.
 
-## Privacy and marketing accuracy
+External dependencies: Google Fonts, illustrative stock images from Unsplash and the Google Maps city-level iframe. These require internet access to load; browser/system fonts and background fills remain functional if resources are unavailable.
 
-- The demo **does not send, save, or upload** visitor information anywhere.
-- The name, descriptions, teaching pathways, staff profile layouts and stock portraits are illustrative, not claims about an actual academy.
-- All eight demo faculty names, teaching histories and qualifications are invented examples, and Unsplash portraits show unrelated people. Do not present any profile as a real teacher or employee; replace with academy-verified staff information and consented photos before deployment.
-- It contains no fake testimonials, ranking statistics, examination results, real phone numbers, or invented course fees.
-- The top banner identifies the site as a fictional portfolio demo. Do not remove that disclosure when presenting this unlicensed concept as a demo.
-- The `robots` meta tag is `noindex, nofollow` to discourage indexing. This is **not a security or access-control mechanism** and does not guarantee that a public demo will stay out of search results.
-- Fonts load from Google Fonts when the visitor has internet access; system fallback fonts work offline.
-- There are no external libraries, trackers, backend services, or API calls.
+## Functionality & privacy guarantees
 
-## Customizing for a real client
+- Real student/parent data is **not** submitted, saved, transmitted or stored by this site. Inputs are only used to show a preview until the page is refreshed or closed.
+- The WhatsApp control **does not open a real chat** because a verified academy WhatsApp number has not been supplied; it shows sample text.
+- The map is for **Lahore city**, not the campus address. Social links are labels, not invented accounts.
+- Course fees are intentionally listed as *ask academy*; all batch times/durations are demo examples and not guarantees.
+- A PDF downloaded from the demo is **not** an official academy notice, examination paper, paid receipt or actual fee challan.
+- No real student results, testimonials, positions, exams, staff or qualifications are asserted.
+- The `noindex, nofollow` tag discourages indexing; it does not make a public website private.
+- No account system, payment processor, backend, contact email service or database exists.
 
-Before deployment for an actual academy:
+## Before customizing for a real academy
 
-1. Obtain written approval to use its name, logo, imagery, address, phone number, and official course offerings.
-2. Replace all example copy, metadata and the favicon with approved branding.
-3. Verify all course names, fees, schedules, batch availability, teacher names, roles, qualifications, experience, and legal/privacy content. Obtain each teacher’s permission to publish their photo; replace all sample stock portraits with approved real faculty photos.
-4. Select an approved inquiry channel (email, WhatsApp Business, or a privacy-conscious form service); configure its **verified** contact information. Do not silently collect personal data.
-5. Add a real privacy notice if you collect admissions inquiries. Where appropriate, add consent language, anti-spam protection, retention rules, and response procedures.
-6. Replace the demo banner only **after** the site is legitimately operated by that real institution and all claims are approved.
-7. Use HTTPS, ensure the domain is controlled by the academy, and do a full mobile and accessibility review.
+1. Obtain client approval and verified academy name, branding, address, maps pin, official WhatsApp number, email, social media and operating hours.
+2. Obtain accurate course lists, sanctioned syllabi, durations, real batches, fees and policies.
+3. Get written permission for staff profiles/photos, and appropriate guardian consent for student images/results. Remove all fictional text, sample staff, sample scores and illustrative photos.
+4. Implement real privacy notices, lawful collection, data minimization, secure transmission, retention, anti-spam protection and consent before enabling admissions.
+5. If implementing a real student portal, add server-side accounts/authentication, role-based access, secure database storage, session protections and proper PDF generation per student. Never expose student data on a public static page.
+6. Configure WhatsApp/phone integrations using the academy's actual, validated business number.
+7. Verify accuracy, accessibility, security and desktop/tablet/mobile layouts with the customer before publishing.
 
-## Suggested portfolio description
+**Copyright and attribution:** NexOrbit's site code is a concept demo. Stock photographs remain subject to their source licenses and any applicable portrait/trademark rights.
 
-> **EduBridge Academy — Concept Website**: A mobile-first admissions landing page for a fictional tuition academy. Includes academic program discovery, course filters, an accessible FAQ, and a privacy-safe inquiry preview. Built with HTML, CSS and vanilla JavaScript by NexOrbit.
-
-## Scope and limitations
-
-This is a **marketing and inquiry UI prototype**, not a live school management system. It does not implement accounts, payments, a student database, live admissions, server-side contact handling, or functional WhatsApp delivery. For real deployment, agree scope and maintenance terms with the client first.
+**NexOrbit:** https://nexorbit.tech/
