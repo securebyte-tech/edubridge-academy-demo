@@ -5,6 +5,7 @@ on:
     paths:
       - index.html
       - style.css
+      - assets/polish.css
       - script.js
       - .github/workflows/demo-qa.yml
   workflow_dispatch:
@@ -27,6 +28,7 @@ jobs:
           import re
           html = Path('index.html').read_text()
           css = Path('style.css').read_text()
+          polish = Path('assets/polish.css').read_text()
           js = Path('script.js').read_text()
           class CheckHtml(HTMLParser):
               void = {'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
@@ -65,6 +67,9 @@ jobs:
           refs=set(re.findall(r'document.getElementById\(\'([^\']+)\'\)',js))
           assert refs.issubset(set(ids)), 'Broken JS ID references '+str(refs-set(ids))
           assert css.count('{')==css.count('}'),'Unbalanced CSS braces'
+          assert polish.count('{')==polish.count('}'),'Unbalanced polish CSS braces'
+          assert 'assets/polish.css?v=' in html, 'Missing polish CSS link'
+          assert html.count('class="ac-explore-item"') == 3, 'Missing feature rail'
           print('PASS: HTML balanced, IDs present, 11 courses, 8 teachers, 4 results, PDFs and JS selectors.')
           PY
       - name: Test generated PDF structure
@@ -87,3 +92,34 @@ jobs:
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
           if command -v pdfinfo >/dev/null 2>&1; then pdfinfo demo-check.pdf | grep 'Pages: *1'; else echo 'pdfinfo unavailable; header + xref checked'; fi
+
+      - name: Preview in headless Chrome
+        shell: bash
+        run: |
+          set -e
+          BROWSER="$(command -v google-chrome || command -v chromium || command -v chromium-browser || true)"
+          if [ -z "$BROWSER" ]; then
+            echo "Browser unavailable; structural checks still passed."
+            exit 0
+          fi
+          mkdir -p previews
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/edubridge-http.log 2>&1 &
+          sleep 2
+          for shot in hero faculty mobile; do
+            case "$shot" in
+              hero) WIDTH=1440; HEIGHT=1050; ROUTE=/ ;;
+              faculty) WIDTH=1440; HEIGHT=1100; ROUTE=/#faculty ;;
+              mobile) WIDTH=390; HEIGHT=920; ROUTE=/ ;;
+            esac
+            echo "Snapshot $shot using $BROWSER"
+            timeout 35s "$BROWSER" --headless --no-sandbox --disable-dev-shm-usage --disable-gpu --hide-scrollbars --disable-extensions --window-size="$WIDTH,$HEIGHT" --virtual-time-budget=7000 --screenshot="previews/$shot.png" "http://127.0.0.1:8765$ROUTE" || true
+          done
+          ls -lh previews || true
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: EduBridge-Visual-QA
+          path: previews/*.png
+          retention-days: 7
+          if-no-files-found: ignore
