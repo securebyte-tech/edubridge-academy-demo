@@ -15,13 +15,13 @@ A responsive, static academy admissions landing-page demo designed for NexOrbit'
 - `style.css` — all responsive styling
 - `script.js` — mobile menu, program filters, program selection, and inquiry preview
 - `assets/favicon.svg` — locally hosted illustrated favicon
-- The Faculty section loads four illustrative Unsplash stock portraits as examples. These are not photos of academy staff.
+- The Faculty section loads eight verified-loading illustrative Unsplash stock portraits as examples. These are not photos of academy staff.
 
 ## Functional interactions
 
 - Navigation links and mobile hamburger menu
 - Course category filters (`All`, `School`, `Intermediate`, `Entry tests`)
-- Faculty showcase with four sample subject profiles, illustrative stock portraits and unverified qualification/experience placeholders
+- Faculty showcase with eight fictional subject profiles, illustrative stock portraits and unverified qualification/experience placeholders
 - Course-specific inquiry buttons auto-select the correct course
 - Required-field validation and an inquiry preview modal
 - Copy-to-clipboard button (with a local-file fallback)
@@ -31,7 +31,7 @@ A responsive, static academy admissions landing-page demo designed for NexOrbit'
 
 - The demo **does not send, save, or upload** visitor information anywhere.
 - The name, descriptions, teaching pathways, staff profile layouts and stock portraits are illustrative, not claims about an actual academy.
-- Faculty names and portraits must not be represented as genuine employees or staff of EduBridge Academy; all experience and qualifications require confirmation.
+- All eight demo faculty names, teaching histories and qualifications are invented examples, and Unsplash portraits show unrelated people. Do not present any profile as a real teacher or employee; replace with academy-verified staff information and consented photos before deployment.
 - It contains no fake testimonials, ranking statistics, examination results, real phone numbers, or invented course fees.
 - The top banner identifies the site as a fictional portfolio demo. Do not remove that disclosure when presenting this unlicensed concept as a demo.
 - The `robots` meta tag is `noindex, nofollow` to discourage indexing. This is **not a security or access-control mechanism** and does not guarantee that a public demo will stay out of search results.
