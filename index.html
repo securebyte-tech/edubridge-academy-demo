@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=edubridge-full-demo-v1">
-  <link rel="stylesheet" href="assets/polish.css?v=20261127-v3">
+  <link rel="stylesheet" href="assets/polish.css?v=20261127-v4">
   <script src="script.js?v=edubridge-full-demo-v1" defer></script>
 </head>
 <body>
@@ -633,7 +633,10 @@
     <p class="ac-demo-confirmation">No real WhatsApp message is sent by this demo. An official number must be supplied before launch.</p>
   </div></dialog>
 
-  <button type="button" class="ac-floating-whatsapp" id="floatingWhatsApp" aria-label="Preview WhatsApp contact (demo only)"><span class="ac-wa-icon" aria-hidden="true">✆</span><span>WhatsApp <small>DEMO</small></span></button>
+  <button type="button" class="ac-floating-whatsapp" id="floatingWhatsApp" aria-label="Preview a WhatsApp inquiry — demo only, no message is sent">
+    <svg class="ac-wa-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.966-.273-.099-.471-.148-.67.15-.198.297-.767.966-.94 1.164-.173.198-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.476-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.496.099-.198.05-.372-.025-.52-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.48 1.064 2.876 1.213 3.074c.149.198 2.095 3.2 5.075 4.487.708.306 1.26.489 1.69.626.71.226 1.356.194 1.866.118.569-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.404h-.004a9.93 9.93 0 0 1-5.031-1.378l-.361-.215-3.739.98.998-3.648-.235-.374a9.93 9.93 0 0 1-1.526-5.305c.002-5.478 4.461-9.934 9.939-9.934a9.87 9.87 0 0 1 7.025 2.911 9.87 9.87 0 0 1 2.907 7.03c-.003 5.478-4.462 9.934-9.938 9.934m8.454-18.385A11.88 11.88 0 0 0 12.053 0C5.495 0 .156 5.337.153 11.897a11.85 11.85 0 0 0 1.583 5.93L.05 24l6.3-1.653a11.9 11.9 0 0 0 5.7 1.454h.005c6.558 0 11.897-5.338 11.9-11.898a11.8 11.8 0 0 0-3.4-8.45z"/></svg>
+    <span class="ac-wa-label">WhatsApp Preview</span>
+  </button>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
