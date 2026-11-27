@@ -303,3 +303,33 @@ a,button{touch-action:manipulation}
   .academy-hero-copy h1{font-size:clamp(37px,9.7vw,50px);letter-spacing:-.026em;line-height:1.17}
   .ac-explore-copy strong{font-size:12px}
 }
+
+/* EduBridge WhatsApp floating button polish — demo-only behavior unchanged */
+.ac-floating-whatsapp{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:11px;
+  right:22px;
+  bottom:22px;
+  padding:13px 19px;
+  min-height:54px;
+  border-radius:999px;
+  border:1px solid #ffffff31;
+  background:linear-gradient(135deg,#1eaa76 0%,#15805f 100%);
+  color:#fff;
+  font-size:13px;
+  font-weight:800;
+  line-height:1.25;
+  box-shadow:0 13px 34px #07372d78;
+  transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.ac-floating-whatsapp:hover{background:linear-gradient(135deg,#1a9a6d,#116b52);transform:translateY(-2px);box-shadow:0 17px 38px #07372d8f}
+.ac-floating-whatsapp:focus-visible{outline:3px solid #ffd98d;outline-offset:4px}
+.ac-floating-whatsapp .ac-wa-mark{display:block;width:25px;height:25px;flex:0 0 25px;color:#fff}
+.ac-floating-whatsapp .ac-wa-label{display:block;color:#fff;font-size:13px;line-height:1.25;font-weight:800;white-space:nowrap;letter-spacing:0}
+@media(max-width:650px){
+  .ac-floating-whatsapp{right:13px;bottom:13px;min-height:49px;gap:9px;padding:11px 15px}
+  .ac-floating-whatsapp .ac-wa-mark{width:22px;height:22px;flex-basis:22px}
+  .ac-floating-whatsapp .ac-wa-label{font-size:12px}
+}
