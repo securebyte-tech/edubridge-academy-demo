@@ -123,3 +123,15 @@ jobs:
           path: previews/*.png
           retention-days: 7
           if-no-files-found: ignore
+
+      - name: Upload reproducible preview source
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: EduBridge-Site-Source
+          path: |
+            index.html
+            style.css
+            script.js
+            assets/
+          retention-days: 7
