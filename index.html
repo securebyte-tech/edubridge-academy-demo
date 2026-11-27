@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#15243d">
-  <meta name="description" content="EduBridge Academy is a fictional academy website concept by NexOrbit, demonstrating course discovery and admissions inquiries.">
+  <meta name="description" content="EduBridge Academy is a fictional academy demo by NexOrbit: courses, faculty, admissions, sample results, student portal, notices and PDF resources.">
   <meta name="robots" content="noindex, nofollow">
   <title>EduBridge Academy — Academy Website Demo by NexOrbit</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=faculty-layout-v4-20261127">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=edubridge-full-demo-v1">
+  <script src="script.js?v=edubridge-full-demo-v1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -20,7 +20,7 @@
   <div class="demo-bar" role="note">
     <div class="container demo-bar-inner">
       <span class="demo-status"><span class="demo-dot" aria-hidden="true"></span> CONCEPT WEBSITE</span>
-      <span class="demo-message">Fictional academy · Not an official institution · No admissions are being accepted</span>
+      <span class="demo-message">Fictional academy · Sample teachers, results, portal and notices · No live admissions</span>
       <a href="https://nexorbit.tech/" target="_blank" rel="noopener noreferrer">A NexOrbit portfolio demo <span aria-hidden="true">↗</span></a>
     </div>
   </div>
@@ -33,126 +33,182 @@
       </a>
 
       <nav class="desktop-nav" aria-label="Primary navigation">
-        <a href="#programs">Programs</a>
-        <a href="#approach">Our approach</a>
-        <a href="#faculty">Teachers</a>
-        <a href="#admissions">Admissions</a>
-        <a href="#faqs">FAQs</a>
+        <a href="#programs">Courses</a>
+        <a href="#faculty">Faculty</a>
+        <a href="#achievers">Results</a>
+        <a href="#noticeboard">Downloads</a>
+        <a href="#contact">Contact</a>
       </nav>
-      <a class="button button-sm button-primary nav-cta" href="#admissions">Ask about admission <span aria-hidden="true">↗</span></a>
+      <a class="button button-sm button-primary nav-cta" href="#admissions">Apply Online <span aria-hidden="true">↗</span></a>
       <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Open navigation menu">
         <span></span><span></span><span></span>
       </button>
     </div>
     <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
-      <a href="#programs">Programs</a>
-      <a href="#approach">Our approach</a>
-        <a href="#faculty">Teachers</a>
+      <a href="#programs">Courses</a>
+      <a href="#faculty">Faculty</a>
+      <a href="#achievers">Results</a>
+      <a href="#noticeboard">Notices &amp; Downloads</a>
+      <a href="#portal">Student Portal</a>
       <a href="#admissions">Admissions</a>
-      <a href="#faqs">FAQs</a>
-      <a class="mobile-nav-action" href="#admissions">Ask about admission <span aria-hidden="true">↗</span></a>
+      <a href="#contact">Contact</a>
+      <a class="mobile-nav-action" href="#admissions">Apply Online (Demo) ↗</a>
     </nav>
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-glow" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow hero-eyebrow"><span class="sparkle" aria-hidden="true">✳</span> A MORE CONFIDENT WAY TO LEARN</div>
-          <h1 id="hero-title">A clearer path to <em>what's next.</em></h1>
-          <p class="hero-intro">From Matric and Intermediate to entry-test preparation, find the information you need to take your next academic step.</p>
-          <div class="hero-actions">
-            <a class="button button-primary button-large" href="#programs">Explore programs <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="#admissions">See how inquiries work <span aria-hidden="true">→</span></a>
+    <section class="academy-hero" aria-labelledby="hero-title">
+      <div class="container academy-hero-grid">
+        <div class="academy-hero-copy">
+          <div class="academy-hero-eyebrow"><span class="academy-spark" aria-hidden="true">✦</span> SESSION 2026–27 · WEBSITE DEMO</div>
+          <h1 id="hero-title">Shaping futures.<br><em>Building excellence.</em></h1>
+          <p>Explore Matric, Intermediate, entry-test preparation and skill-building programs — presented in a modern academy website experience for students and parents.</p>
+          <div class="academy-hero-buttons">
+            <a href="#admissions" class="button ac-button-gold">Apply Online <span aria-hidden="true">↗</span></a>
+            <button type="button" class="button ac-button-outline" id="openDemoClass">Book a Free Demo Class <span aria-hidden="true">↗</span></button>
           </div>
-          <div class="hero-values" aria-label="Website features">
-            <span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8" /></svg> Easy course discovery</span>
-            <span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8" /></svg> One-place inquiries</span>
-          </div>
+          <div class="academy-hero-trust"><span>✓ Course details</span><span>✓ Faculty introductions</span><span>✓ Parent portal demo</span></div>
+          <p class="academy-hero-disclaimer">Portfolio concept only — admissions and bookings are previews, not live submissions.</p>
         </div>
-
-        <div class="hero-visual" aria-label="Illustration of three study pathways">
-          <div class="visual-orbit visual-orbit-one" aria-hidden="true"></div>
-          <div class="visual-orbit visual-orbit-two" aria-hidden="true"></div>
-          <div class="visual-spark visual-spark-one" aria-hidden="true">✦</div>
-          <div class="visual-spark visual-spark-two" aria-hidden="true">✧</div>
-          <div class="roadmap-card">
-            <div class="roadmap-header">
-              <div><span class="roadmap-kicker">EXPLORE YOUR OPTIONS</span><h2>Your learning roadmap</h2></div>
-              <span class="roadmap-book" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Zm0 0v15"/></svg></span>
-            </div>
-            <div class="roadmap-track" aria-hidden="true">
-              <span class="roadmap-line"></span>
-              <div class="roadmap-row">
-                <span class="roadmap-number number-one">01</span>
-                <div class="roadmap-row-copy"><strong>Build your foundation</strong><span>Matric · Grades 9–10</span></div>
-                <span class="roadmap-arrow">↗</span>
-              </div>
-              <div class="roadmap-row">
-                <span class="roadmap-number number-two">02</span>
-                <div class="roadmap-row-copy"><strong>Choose your direction</strong><span>FSc · ICS · Intermediate</span></div>
-                <span class="roadmap-arrow">↗</span>
-              </div>
-              <div class="roadmap-row">
-                <span class="roadmap-number number-three">03</span>
-                <div class="roadmap-row-copy"><strong>Prepare for what's next</strong><span>ECAT · MDCAT pathways</span></div>
-                <span class="roadmap-arrow">↗</span>
-              </div>
-            </div>
-            <div class="roadmap-footer"><span class="mini-stars" aria-hidden="true">✳</span> One place for courses, questions &amp; next steps</div>
-          </div>
-          <div class="floating-pill floating-pill-left"><span class="floating-icon" aria-hidden="true">✦</span><span>Find your direction</span></div>
-          <div class="floating-pill floating-pill-right"><span class="tiny-circle" aria-hidden="true">✓</span><span>Start with clarity</span></div>
+        <div class="academy-hero-photo-shell">
+          <img class="academy-hero-photo" src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&amp;fit=crop&amp;w=1400&amp;q=82" alt="Illustrative stock photograph of an educational classroom, not an actual EduBridge Academy facility" width="1400" height="1150" fetchpriority="high" decoding="async">
+          <div class="academy-hero-photo-shade" aria-hidden="true"></div>
+          <div class="academy-hero-picture-badge"><span class="academy-badge-icon" aria-hidden="true">✦</span><div><strong>Learn with purpose</strong><span>Find your next academic step</span></div></div>
+          <div class="academy-hero-corner-tag">CLASSROOM STOCK PHOTO · DEMO</div>
         </div>
       </div>
-      <div class="container hero-bottom"><span>YOUR FUTURE, ONE STEP AT A TIME</span><span aria-hidden="true">SCROLL TO EXPLORE ↓</span></div>
+      <div class="container academy-hero-bottom"><span>EDUBRIDGE ACADEMY · FICTIONAL PORTFOLIO DEMO</span><a href="#programs">EXPLORE COURSES <span aria-hidden="true">↓</span></a></div>
     </section>
 
-    <section class="section programs-section" id="programs" aria-labelledby="programs-title">
+    <section class="section academy-programs" id="programs" aria-labelledby="programs-title">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow"><span class="eyebrow-rule"></span> 01 / STUDY PATHWAYS</div>
-            <h2 id="programs-title">Explore the path that <span>fits you.</span></h2>
-            <p>Different goals call for different study plans. Start with the level you're interested in.</p>
-          </div>
-          <div class="section-head-note"><span class="section-head-icon" aria-hidden="true">↗</span><span>Three pathways.<br>One clear starting point.</span></div>
+        <div class="academy-section-intro">
+          <div><div class="ac-kicker">01 / COURSES &amp; PROGRAMS</div><h2 id="programs-title">Find your <span>learning pathway.</span></h2><p>From board exams to entry tests and practical IT skills, compare courses before making an inquiry.</p></div>
+          <span class="ac-intro-note">Courses, durations and batch timings are illustrative examples.</span>
         </div>
-
-        <div class="filter-row" role="group" aria-label="Filter programs">
+        <div class="filter-row academy-filter-row" role="group" aria-label="Filter programs">
           <div class="filter-controls">
-            <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All programs</button>
-            <button class="filter-button" type="button" data-filter="school" aria-pressed="false">School</button>
-            <button class="filter-button" type="button" data-filter="intermediate" aria-pressed="false">Intermediate</button>
-            <button class="filter-button" type="button" data-filter="entry" aria-pressed="false">Entry tests</button>
+            <button type="button" class="filter-button active" data-filter="all" aria-pressed="true">All courses</button>
+            <button type="button" class="filter-button" data-filter="school" aria-pressed="false">Matric</button>
+            <button type="button" class="filter-button" data-filter="intermediate" aria-pressed="false">Intermediate</button>
+            <button type="button" class="filter-button" data-filter="entry" aria-pressed="false">Entry tests</button>
+            <button type="button" class="filter-button" data-filter="skills" aria-pressed="false">Languages &amp; IT</button>
           </div>
-          <span class="program-count" aria-live="polite" id="programCount">Showing 3 programs</span>
+          <span class="program-count" id="programCount" aria-live="polite">Showing 11 programs</span>
         </div>
-
-        <div class="course-grid" id="courseGrid">
-          <article class="course-card course-matric" data-category="school">
-            <div class="course-top"><span class="course-chip">GRADES 9–10</span><span class="course-symbol" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="9" y="7" width="30" height="34" rx="5"/><path d="M16 17h16M16 24h12M16 31h9"/></svg></span></div>
-            <div class="course-body"><span class="course-kicker">01 / SCHOOL</span><h3>Matric<br>Foundation</h3><p>Explore academic support and test preparation for the final two years of school.</p></div>
-            <div class="course-meta"><span>Core subjects</span><span>Board preparation</span></div>
-            <button class="course-link" type="button" data-course="Matric (Grades 9–10)">Ask about this program <span aria-hidden="true">↗</span></button>
+        <div class="course-grid ac-course-grid" id="courseGrid">
+          <article class="course-card ac-course-card" data-category="school" data-courseid="matric-9">
+            <div class="ac-course-visual ac-course-tone-school"><span class="ac-course-number">01</span><span class="ac-course-art" aria-hidden="true">✎</span></div>
+            <div class="ac-course-body"><span class="ac-course-label">School</span><h3>Grade 9 — Matric</h3><p>Math, Physics, Chemistry &amp; English</p>
+              <div class="ac-course-attributes"><div><span>Duration <small>DEMO</small></span><strong>9 months</strong></div><div><span>Batch timings <small>DEMO</small></span><strong>Morning / Evening</strong></div></div>
+              <div class="ac-course-actions">
+                <button class="ac-syllabus-button" type="button" data-syllabus="matric-9">View Syllabus / Fee <span aria-hidden="true">↗</span></button>
+                <button class="ac-enquiry-button" type="button" data-course="Matric (Grade 9)">Enquire</button>
+              </div>
+            </div>
           </article>
-
-          <article class="course-card course-inter" data-category="intermediate">
-            <div class="course-top"><span class="course-chip">GRADES 11–12</span><span class="course-symbol" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 6 5 16l19 10 19-10L24 6Z"/><path d="M12 21v11c6 5 18 5 24 0V21M43 16v17"/></svg></span></div>
-            <div class="course-body"><span class="course-kicker">02 / COLLEGE</span><h3>FSc &amp; ICS<br>Preparation</h3><p>Find an academic direction and learn about intermediate-level science and computing tracks.</p></div>
-            <div class="course-meta"><span>Pre-Medical</span><span>Pre-Engineering</span><span>ICS</span></div>
-            <button class="course-link" type="button" data-course="FSc / ICS (Intermediate)">Ask about this program <span aria-hidden="true">↗</span></button>
+          <article class="course-card ac-course-card" data-category="school" data-courseid="matric-10">
+            <div class="ac-course-visual ac-course-tone-school"><span class="ac-course-number">02</span><span class="ac-course-art" aria-hidden="true">✎</span></div>
+            <div class="ac-course-body"><span class="ac-course-label">School</span><h3>Grade 10 — Matric</h3><p>Board preparation &amp; concept revision</p>
+              <div class="ac-course-attributes"><div><span>Duration <small>DEMO</small></span><strong>9 months</strong></div><div><span>Batch timings <small>DEMO</small></span><strong>Morning / Evening</strong></div></div>
+              <div class="ac-course-actions">
+                <button class="ac-syllabus-button" type="button" data-syllabus="matric-10">View Syllabus / Fee <span aria-hidden="true">↗</span></button>
+                <button class="ac-enquiry-button" type="button" data-course="Matric (Grade 10)">Enquire</button>
+              </div>
+            </div>
           </article>
-
-          <article class="course-card course-entry" data-category="entry">
-            <div class="course-top"><span class="course-chip">NEXT STEP</span><span class="course-symbol" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="10"/><circle cx="24" cy="24" r="3"/></svg></span></div>
-            <div class="course-body"><span class="course-kicker">03 / ADMISSIONS TESTS</span><h3>Entry Test<br>Pathways</h3><p>Explore structured preparation options for university entry tests and aptitude assessments.</p></div>
-            <div class="course-meta"><span>ECAT</span><span>MDCAT</span><span>Practice tests</span></div>
-            <button class="course-link" type="button" data-course="Entry Test Preparation (ECAT / MDCAT)">Ask about this program <span aria-hidden="true">↗</span></button>
+          <article class="course-card ac-course-card" data-category="intermediate" data-courseid="pre-med">
+            <div class="ac-course-visual ac-course-tone-intermediate"><span class="ac-course-number">03</span><span class="ac-course-art" aria-hidden="true">◇</span></div>
+            <div class="ac-course-body"><span class="ac-course-label">Intermediate</span><h3>FSc Pre-Medical</h3><p>Biology, Chemistry, Physics</p>
+              <div class="ac-course-attributes"><div><span>Duration <small>DEMO</small></span><strong>2 academic years</strong></div><div><span>Batch timings <small>DEMO</small></span><strong>Morning / Evening</strong></div></div>
+              <div class="ac-course-actions">
+                <button class="ac-syllabus-button" type="button" data-syllabus="pre-med">View Syllabus / Fee <span aria-hidden="true">↗</span></button>
+                <button class="ac-enquiry-button" type="button" data-course="FSc Pre-Medical">Enquire</button>
+              </div>
+            </div>
+          </article>
+          <article class="course-card ac-course-card" data-category="intermediate" data-courseid="pre-eng">
+            <div class="ac-course-visual ac-course-tone-intermediate"><span class="ac-course-number">04</span><span class="ac-course-art" aria-hidden="true">◇</span></div>
+            <div class="ac-course-body"><span class="ac-course-label">Intermediate</span><h3>FSc Pre-Engineering</h3><p>Mathematics, Physics &amp; Chemistry</p>
+              <div class="ac-course-attributes"><div><span>Duration <small>DEMO</small></span><strong>2 academic years</strong></div><div><span>Batch timings <small>DEMO</small></span><strong>Morning / Evening</strong></div></div>
+              <div class="ac-course-actions">
+                <button class="ac-syllabus-button" type="button" data-syllabus="pre-eng">View Syllabus / Fee <span aria-hidden="true">↗</span></button>
+                <button class="ac-enquiry-button" type="button" data-course="FSc Pre-Engineering">Enquire</button>
+              </div>
+            </div>
+          </article>
+          <article class="course-card ac-course-card" data-category="intermediate" data-courseid="ics">
+            <div class="ac-course-visual ac-course-tone-intermediate"><span class="ac-course-number">05</span><span class="ac-course-art" aria-hidden="true">◇</span></div>
+            <div class="ac-course-body"><span class="ac-course-label">Intermediate</span><h3>ICS — Computer Science</h3><p>Computer Science, Math &amp; Physics</p>
+              <div class="ac-course-attributes"><div><span>Duration <small>DEMO</small></span><strong>2 academic years</strong></div><div><span>Batch timings <small>DEMO</small></span><strong>Morning / Evening</strong></div></div>
+              <div class="ac-course-actions">
+                <button class="ac-syllabus-button" type="button" data-syllabus="ics">View Syllabus / Fee <span aria-hidden="true">↗</span></button>
+                <button class="ac-enquiry-button" type="button" data-course="ICS">Enquire</button>
+              </div>
+            </div>
+          </article>
+          <article class="course-card ac-course-card" data-category="intermediate" data-courseid="icom">
+            <div class="ac-course-visual ac-course-tone-intermediate"><span class="ac-course-number">06</span><span class="ac-course-art" aria-hidden="true">◇</span></div>
+            <div class="ac-course-body"><span class="ac-course-label">Intermediate</span><h3>I.Com — Commerce</h3><p>Accounting, Economics &amp; Business</p>
+              <div class="ac-course-attributes"><div><span>Duration <small>DEMO</small></span><strong>2 academic years</strong></div><div><span>Batch timings <small>DEMO</small></span><strong>Morning / Evening</strong></div></div>
+              <div class="ac-course-actions">
+                <button class="ac-syllabus-button" type="button" data-syllabus="icom">View Syllabus / Fee <span aria-hidden="true">↗</span></button>
+                <button class="ac-enquiry-button" type="button" data-course="I.Com">Enquire</button>
+              </div>
+            </div>
+          </article>
+          <article class="course-card ac-course-card" data-category="entry" data-courseid="mdcat">
+            <div class="ac-course-visual ac-course-tone-entry"><span class="ac-course-number">07</span><span class="ac-course-art" aria-hidden="true">◎</span></div>
+            <div class="ac-course-body"><span class="ac-course-label">Entry test</span><h3>MDCAT Preparation</h3><p>Medical entrance exam practice</p>
+              <div class="ac-course-attributes"><div><span>Duration <small>DEMO</small></span><strong>12 weeks</strong></div><div><span>Batch timings <small>DEMO</small></span><strong>Evening / Weekend</strong></div></div>
+              <div class="ac-course-actions">
+                <button class="ac-syllabus-button" type="button" data-syllabus="mdcat">View Syllabus / Fee <span aria-hidden="true">↗</span></button>
+                <button class="ac-enquiry-button" type="button" data-course="MDCAT Preparation">Enquire</button>
+              </div>
+            </div>
+          </article>
+          <article class="course-card ac-course-card" data-category="entry" data-courseid="ecat">
+            <div class="ac-course-visual ac-course-tone-entry"><span class="ac-course-number">08</span><span class="ac-course-art" aria-hidden="true">◎</span></div>
+            <div class="ac-course-body"><span class="ac-course-label">Entry test</span><h3>ECAT Preparation</h3><p>Engineering entrance test practice</p>
+              <div class="ac-course-attributes"><div><span>Duration <small>DEMO</small></span><strong>12 weeks</strong></div><div><span>Batch timings <small>DEMO</small></span><strong>Evening / Weekend</strong></div></div>
+              <div class="ac-course-actions">
+                <button class="ac-syllabus-button" type="button" data-syllabus="ecat">View Syllabus / Fee <span aria-hidden="true">↗</span></button>
+                <button class="ac-enquiry-button" type="button" data-course="ECAT Preparation">Enquire</button>
+              </div>
+            </div>
+          </article>
+          <article class="course-card ac-course-card" data-category="skills" data-courseid="english">
+            <div class="ac-course-visual ac-course-tone-skills"><span class="ac-course-number">09</span><span class="ac-course-art" aria-hidden="true">⌘</span></div>
+            <div class="ac-course-body"><span class="ac-course-label">Languages &amp; IT</span><h3>Spoken English</h3><p>Conversation, speaking &amp; confidence</p>
+              <div class="ac-course-attributes"><div><span>Duration <small>DEMO</small></span><strong>8 weeks</strong></div><div><span>Batch timings <small>DEMO</small></span><strong>Evening / Weekend</strong></div></div>
+              <div class="ac-course-actions">
+                <button class="ac-syllabus-button" type="button" data-syllabus="english">View Syllabus / Fee <span aria-hidden="true">↗</span></button>
+                <button class="ac-enquiry-button" type="button" data-course="Spoken English">Enquire</button>
+              </div>
+            </div>
+          </article>
+          <article class="course-card ac-course-card" data-category="skills" data-courseid="it-basics">
+            <div class="ac-course-visual ac-course-tone-skills"><span class="ac-course-number">10</span><span class="ac-course-art" aria-hidden="true">⌘</span></div>
+            <div class="ac-course-body"><span class="ac-course-label">Languages &amp; IT</span><h3>Computer &amp; IT Basics</h3><p>Office tools and digital literacy</p>
+              <div class="ac-course-attributes"><div><span>Duration <small>DEMO</small></span><strong>8 weeks</strong></div><div><span>Batch timings <small>DEMO</small></span><strong>Evening / Weekend</strong></div></div>
+              <div class="ac-course-actions">
+                <button class="ac-syllabus-button" type="button" data-syllabus="it-basics">View Syllabus / Fee <span aria-hidden="true">↗</span></button>
+                <button class="ac-enquiry-button" type="button" data-course="Computer &amp; IT Basics">Enquire</button>
+              </div>
+            </div>
+          </article>
+          <article class="course-card ac-course-card" data-category="skills" data-courseid="web-basics">
+            <div class="ac-course-visual ac-course-tone-skills"><span class="ac-course-number">11</span><span class="ac-course-art" aria-hidden="true">⌘</span></div>
+            <div class="ac-course-body"><span class="ac-course-label">Languages &amp; IT</span><h3>Web Development Basics</h3><p>Introduction to HTML, CSS and web pages</p>
+              <div class="ac-course-attributes"><div><span>Duration <small>DEMO</small></span><strong>12 weeks</strong></div><div><span>Batch timings <small>DEMO</small></span><strong>Evening / Weekend</strong></div></div>
+              <div class="ac-course-actions">
+                <button class="ac-syllabus-button" type="button" data-syllabus="web-basics">View Syllabus / Fee <span aria-hidden="true">↗</span></button>
+                <button class="ac-enquiry-button" type="button" data-course="Web Development Basics">Enquire</button>
+              </div>
+            </div>
           </article>
         </div>
-        <p class="fine-print">Demo content only. Actual subjects, eligibility, fees, schedules and batch availability would be supplied and approved by the real academy.</p>
+        <p class="ac-smallprint">All course schedules, durations, syllabus examples and fees are demonstration content. A real academy must verify every detail.</p>
       </div>
     </section>
 
@@ -190,6 +246,25 @@
     </section>
 
     
+    <section class="section ac-portal-section" id="portal" aria-labelledby="portal-title">
+      <div class="container ac-portal-wrap">
+        <div class="ac-portal-intro">
+          <div class="ac-kicker ac-kicker-light">02 / PARENT &amp; STUDENT PORTAL</div>
+          <h2 id="portal-title">Progress at a glance.<br><span>Peace of mind at home.</span></h2>
+          <p>A sample parent dashboard designed to make attendance, weekly test performance, progress and fee records easier to understand.</p>
+          <button type="button" class="button ac-button-gold" id="openPortal">Open Portal Demo <span aria-hidden="true">↗</span></button>
+          <small>Interactive preview only. No accounts or real student records.</small>
+        </div>
+        <div class="ac-portal-preview" aria-label="Sample student progress dashboard preview">
+          <div class="ac-preview-head"><span><b class="ac-preview-dot"></b> STUDENT OVERVIEW</span><span class="ac-preview-demo">DEMO</span></div>
+          <div class="ac-preview-person"><span class="ac-preview-avatar">AS</span><div><strong>Ali Student</strong><small>Grade 10 · Sample learner</small></div></div>
+          <div class="ac-preview-stats"><div><span>Attendance</span><strong>92%</strong><small>Sample month</small></div><div><span>Average Score</span><strong>86%</strong><small>Last 4 tests</small></div></div>
+          <div class="ac-mini-chart"><div style="--v:68%"><span></span><small>W1</small></div><div style="--v:78%"><span></span><small>W2</small></div><div style="--v:86%"><span></span><small>W3</small></div><div style="--v:92%"><span></span><small>W4</small></div></div>
+          <div class="ac-preview-foot"><span><b class="ac-status-circle"></b> Latest voucher: sample unpaid</span><span>View details ↗</span></div>
+        </div>
+      </div>
+    </section>
+
     <section class="section faculty-section" id="faculty" aria-labelledby="faculty-title">
       <div class="container">
         <div class="faculty-heading">
@@ -368,70 +443,175 @@
       </div>
     </section>
 
-    <section class="section admission-section" id="admissions" aria-labelledby="admission-title">
-      <div class="container admission-shell">
-        <div class="admission-copy">
-          <div class="eyebrow"><span class="eyebrow-rule"></span> 04 / ADMISSIONS INQUIRY</div>
-          <h2 id="admission-title">Every next step<br>starts with <span>a question.</span></h2>
-          <p>Not sure where to begin? Try the sample inquiry flow. It shows how a real academy could help visitors make contact with clarity.</p>
-          <div class="admission-note"><span class="admission-note-icon" aria-hidden="true">✳</span><div><strong>100% demo experience</strong><p>No inquiry is submitted, stored or sent. Real academy contact details must be added before launch.</p></div></div>
-          <div class="admission-squiggle" aria-hidden="true">↝</div>
+    <section class="section ac-admission-section" id="admissions" aria-labelledby="admission-title">
+      <div class="container ac-admission-layout">
+        <div class="ac-admission-intro">
+          <div class="ac-kicker">07 / ADMISSION INQUIRY</div><h2 id="admission-title">Your next chapter <span>starts here.</span></h2><p>Preview a structured admission inquiry with the information an academy might need to guide a student.</p>
+          <div class="ac-process-steps"><div><b>01</b><span>Choose your course</span></div><div><b>02</b><span>Enter sample student details</span></div><div><b>03</b><span>Preview your inquiry — nothing is sent</span></div></div>
+          <div class="ac-privacy-card"><strong>Privacy-first demo</strong><p>No student information is submitted, saved or sent to any academy. Do not enter real personal data while testing this concept.</p></div>
         </div>
-        <div class="inquiry-card">
-          <div class="inquiry-heading"><div><span class="form-eyebrow">START HERE</span><h3>Send an inquiry <span class="form-demo-label">DEMO</span></h3></div><div class="inquiry-bubble" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 14-9-4 18-3-7-7-2ZM12 14l7-11"/></svg></div></div>
-          <p>Fill in the example below to preview an admissions message.</p>
+        <div class="ac-admission-form-shell">
+          <div class="ac-admission-form-head"><div><span>ADMISSIONS DESK</span><h3>Apply online <small>DEMO</small></h3></div><span class="ac-form-emblem" aria-hidden="true">✦</span></div>
+          <p>Complete the example to see how a student inquiry could be prepared.</p>
           <form id="inquiryForm" novalidate>
-            <div class="form-row">
-              <div class="field"><label for="inquirerName">Your name <span aria-hidden="true">*</span></label><input id="inquirerName" name="name" type="text" placeholder="Your name" autocomplete="name" minlength="2" maxlength="80" required></div>
-              <div class="field"><label for="inquirerRole">I'm a... <span aria-hidden="true">*</span></label><select id="inquirerRole" name="role" required><option value="" disabled selected>Select one</option><option value="Student">Student</option><option value="Parent / guardian">Parent / guardian</option></select></div>
+            <div class="ac-form-fields">
+              <div class="field"><label for="inquirerName">Student full name *</label><input id="inquirerName" name="name" type="text" placeholder="Example: Ali Khan" autocomplete="off" minlength="2" maxlength="80" required></div>
+              <div class="field"><label for="inquirerRole">Applicant type *</label><select id="inquirerRole" name="role" required><option value="" selected disabled>Choose applicant</option><option value="Student">Student</option><option value="Parent / guardian">Parent / guardian</option></select></div>
+              <div class="field"><label for="inquiryGrade">Current / previous class *</label><select id="inquiryGrade" name="grade" required><option value="" selected disabled>Select class</option><option value="Grade 8">Grade 8</option><option value="Grade 9">Grade 9</option><option value="Grade 10">Grade 10</option><option value="Grade 11">Grade 11</option><option value="Grade 12">Grade 12</option><option value="Other">Other</option></select></div>
+              <div class="field"><label for="inquiryMarks">Previous exam marks *</label><input id="inquiryMarks" name="marks" type="text" placeholder="Example: 825/1100" maxlength="30" required></div>
+              <div class="field"><label for="inquiryPhone">Contact phone (demo only) *</label><input id="inquiryPhone" name="phone" type="tel" inputmode="tel" autocomplete="off" placeholder="03XX-XXXXXXX" minlength="10" maxlength="20" required></div>
+              <div class="field"><label for="inquiryProgram">Choose course *</label><select id="inquiryProgram" name="program" required><option value="" disabled selected>Select course</option><option value="Matric (Grade 9)">Matric (Grade 9)</option><option value="Matric (Grade 10)">Matric (Grade 10)</option><option value="FSc Pre-Medical">FSc Pre-Medical</option><option value="FSc Pre-Engineering">FSc Pre-Engineering</option><option value="ICS">ICS</option><option value="I.Com">I.Com</option><option value="MDCAT Preparation">MDCAT Preparation</option><option value="ECAT Preparation">ECAT Preparation</option><option value="Spoken English">Spoken English</option><option value="Computer &amp; IT Basics">Computer &amp; IT Basics</option><option value="Web Development Basics">Web Development Basics</option><option value="Not sure yet">Not sure yet</option></select></div>
+              <div class="field ac-form-full"><label for="inquiryQuestion">Additional questions <span>(optional)</span></label><textarea id="inquiryQuestion" name="question" rows="3" maxlength="400" placeholder="Ask about admissions, timings or course requirements..."></textarea></div>
             </div>
-            <div class="field"><label for="inquiryProgram">Program of interest <span aria-hidden="true">*</span></label><select id="inquiryProgram" name="program" required><option value="" disabled selected>Select a program</option><option value="Matric (Grades 9–10)">Matric (Grades 9–10)</option><option value="FSc / ICS (Intermediate)">FSc / ICS (Intermediate)</option><option value="Entry Test Preparation (ECAT / MDCAT)">Entry Test Preparation (ECAT / MDCAT)</option><option value="Not sure yet">Not sure yet</option></select></div>
-            <div class="field"><label for="inquiryQuestion">Your question <span class="optional-label">OPTIONAL</span></label><textarea id="inquiryQuestion" name="question" rows="3" maxlength="500" placeholder="I'd like to know about subjects, batch timings and admission requirements."></textarea></div>
-            <button class="button button-primary button-full form-submit" type="submit">Preview my inquiry <span aria-hidden="true">↗</span></button>
-            <p class="form-disclaimer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> Demo only — nothing is sent to an academy or server.</p>
+            <button class="button ac-button-gold ac-submit" type="submit">Preview Application <span aria-hidden="true">↗</span></button>
+            <p class="ac-form-disclaimer">Demo preview only · No admissions are submitted · No personal data is retained</p>
           </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ac-achievers-section" id="achievers" aria-labelledby="achievers-title">
+      <div class="container">
+        <div class="academy-section-intro"><div><div class="ac-kicker">04 / STUDENT HIGHLIGHTS</div><h2 id="achievers-title">Celebrate every <span>milestone.</span></h2><p>A results gallery concept for showcasing verified student achievements with permission.</p></div><span class="ac-intro-note">All names, photos and scores below are unrelated fictional examples.</span></div>
+        <div class="ac-achievers-grid">
+          <article class="ac-achiever-card">
+            <div class="ac-achiever-photo"><img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&amp;fit=crop&amp;w=760&amp;h=590&amp;q=78" loading="lazy" decoding="async" alt="Illustrative stock educational photo for fictional sample result 1; not the named student's real photograph" width="760" height="590"><span>FICTIONAL RESULT</span></div>
+            <div class="ac-achiever-info"><span class="ac-achiever-rank">SAMPLE ACHIEVER 01</span><h3>Ayesha Khan</h3><p>Matric · Board Exam</p><div class="ac-score"><strong>1050 / 1100</strong><span>95.5% <small>DEMO SCORE</small></span></div></div>
+          </article>
+          <article class="ac-achiever-card">
+            <div class="ac-achiever-photo"><img src="https://images.unsplash.com/photo-1491013516836-7db643ee125a?auto=format&amp;fit=crop&amp;w=760&amp;h=590&amp;q=78" loading="lazy" decoding="async" alt="Illustrative stock educational photo for fictional sample result 2; not the named student's real photograph" width="760" height="590"><span>FICTIONAL RESULT</span></div>
+            <div class="ac-achiever-info"><span class="ac-achiever-rank">SAMPLE ACHIEVER 02</span><h3>Hamza Ali</h3><p>FSc · Pre-Engineering</p><div class="ac-score"><strong>1018 / 1100</strong><span>92.5% <small>DEMO SCORE</small></span></div></div>
+          </article>
+          <article class="ac-achiever-card">
+            <div class="ac-achiever-photo"><img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&amp;fit=crop&amp;w=760&amp;h=590&amp;q=78" loading="lazy" decoding="async" alt="Illustrative stock educational photo for fictional sample result 3; not the named student's real photograph" width="760" height="590"><span>FICTIONAL RESULT</span></div>
+            <div class="ac-achiever-info"><span class="ac-achiever-rank">SAMPLE ACHIEVER 03</span><h3>Zoya Fatima</h3><p>ICS · Intermediate</p><div class="ac-score"><strong>1032 / 1100</strong><span>93.8% <small>DEMO SCORE</small></span></div></div>
+          </article>
+          <article class="ac-achiever-card">
+            <div class="ac-achiever-photo"><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&amp;fit=crop&amp;w=760&amp;h=590&amp;q=78" loading="lazy" decoding="async" alt="Illustrative stock educational photo for fictional sample result 4; not the named student's real photograph" width="760" height="590"><span>FICTIONAL RESULT</span></div>
+            <div class="ac-achiever-info"><span class="ac-achiever-rank">SAMPLE ACHIEVER 04</span><h3>Bilal Ahmed</h3><p>Matric · Board Exam</p><div class="ac-score"><strong>1025 / 1100</strong><span>93.2% <small>DEMO SCORE</small></span></div></div>
+          </article>
+        </div>
+        <p class="ac-smallprint">No real exam ranks or achievements are claimed. Client deployment requires verified results and consented student imagery, especially for minors.</p>
+      </div>
+    </section>
+
+    <section class="section ac-notices-section" id="noticeboard" aria-labelledby="noticeboard-title">
+      <div class="container">
+        <div class="academy-section-intro"><div><div class="ac-kicker">05 / NOTICE BOARD &amp; RESOURCES</div><h2 id="noticeboard-title">Stay updated. <span>Keep learning.</span></h2><p>New batch announcements, practice material and documents — organized in one place.</p></div><span class="ac-intro-note">Sample announcements, not official academy notices.</span></div>
+        <div class="ac-resources-columns">
+          <div class="ac-notice-panel"><div class="ac-panel-header"><h3>Latest announcements</h3><span>DEMO</span></div>
+            <article class="ac-notice"><time datetime="2026-12-01"><strong>01</strong><small>DEC</small></time><div><span>NEW BATCH · SAMPLE</span><h4>Matric revision batches — example opening</h4><p>A sample announcement to demonstrate how batch information could appear.</p></div></article>
+            <article class="ac-notice"><time datetime="2026-12-10"><strong>10</strong><small>DEC</small></time><div><span>WEEKLY ASSESSMENT · SAMPLE</span><h4>Practice test schedule preview</h4><p>Show students class-wise test dates and preparation instructions.</p></div></article>
+            <article class="ac-notice"><time datetime="2027-01-05"><strong>05</strong><small>JAN</small></time><div><span>ACADEMIC UPDATE · SAMPLE</span><h4>Intermediate course orientation</h4><p>Illustrative orientation details for new students and guardians.</p></div></article>
+          </div>
+          <div class="ac-download-panel"><div class="ac-panel-header"><h3>Free resource previews</h3><span>PDF</span></div>
+            <button class="ac-resource-row" type="button" data-pdf="notes"><span class="ac-resource-icon" aria-hidden="true">↓</span><span><strong>Math Revision Notes</strong><small>Sample practice questions · 1 page</small></span><span class="ac-resource-action">PDF ↗</span></button>
+            <button class="ac-resource-row" type="button" data-pdf="paper"><span class="ac-resource-icon" aria-hidden="true">↓</span><span><strong>Entry Test Practice Paper</strong><small>Illustrative questions · 1 page</small></span><span class="ac-resource-action">PDF ↗</span></button>
+            <button class="ac-resource-row" type="button" data-pdf="date"><span class="ac-resource-icon" aria-hidden="true">↓</span><span><strong>Sample Date Sheet</strong><small>Example weekly test timetable · 1 page</small></span><span class="ac-resource-action">PDF ↗</span></button>
+            <div class="ac-resource-foot">These downloads are generated as clearly watermarked demo PDFs. No official board material is represented.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ac-contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="academy-section-intro"><div><div class="ac-kicker">06 / GET IN TOUCH</div><h2 id="contact-title">Questions? <span>We're here to help.</span></h2><p>A sample contact layout showing how a real academy could present its admission channels and location.</p></div><span class="ac-intro-note">Official academy contact details are not available for this fictional demo.</span></div>
+        <div class="ac-contact-grid">
+          <div class="ac-contact-info">
+            <div class="ac-contact-line"><span class="ac-contact-icon" aria-hidden="true">⌖</span><div><strong>Academy location</strong><p>Lahore, Pakistan — city-level map preview only. Exact address awaits confirmation.</p></div></div>
+            <div class="ac-contact-line"><span class="ac-contact-icon" aria-hidden="true">◷</span><div><strong>Sample office hours</strong><p>Mon–Sat · 9:00 AM–6:00 PM <small>(Example only)</small></p></div></div>
+            <div class="ac-contact-line"><span class="ac-contact-icon" aria-hidden="true">✆</span><div><strong>Phone &amp; WhatsApp</strong><p>To be added after the academy provides its verified number.</p></div></div>
+            <div class="ac-contact-line"><span class="ac-contact-icon" aria-hidden="true">✉</span><div><strong>Email</strong><p>Official academy email to be confirmed.</p></div></div>
+            <div class="ac-contact-social"><strong>Social channels</strong><div><span>Facebook · Demo</span><span>Instagram · Demo</span><span>YouTube · Demo</span></div></div>
+            <button type="button" class="button ac-button-dark" id="contactWhatsApp">Preview WhatsApp Inquiry <span aria-hidden="true">↗</span></button>
+          </div>
+          <div class="ac-map-card"><div class="ac-map-header"><strong>Location preview</strong><span>LAHORE · NOT AN EXACT ADDRESS</span></div><iframe title="Google Maps city-level preview of Lahore, Pakistan, not an academy location" src="https://www.google.com/maps?q=Lahore%2C%20Pakistan&amp;output=embed" width="700" height="400" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><p><span aria-hidden="true">ⓘ</span> Replace this generic city map with a verified academy pin before publishing for a real client.</p></div>
         </div>
       </div>
     </section>
 
     <section class="section faq-section" id="faqs" aria-labelledby="faq-title">
       <div class="container faq-layout">
-        <div class="faq-lead"><div class="eyebrow"><span class="eyebrow-rule"></span> 05 / GOOD TO KNOW</div><h2 id="faq-title">Questions?<br><span>Start here.</span></h2><p>Some commonly asked questions, shown as sample content for a future client website.</p><a class="text-link" href="#admissions">Ask another question <span aria-hidden="true">↗</span></a></div>
+        <div class="faq-lead"><div class="eyebrow"><span class="eyebrow-rule"></span> 08 / QUESTIONS & ANSWERS</div><h2 id="faq-title">Questions?<br><span>Start here.</span></h2><p>Common questions about this interactive demo and what a real academy would need to provide.</p><a class="text-link" href="#admissions">Ask another question <span aria-hidden="true">↗</span></a></div>
         <div class="faq-questions">
           <details><summary>Which programs could an academy feature?<span aria-hidden="true" class="faq-plus">+</span></summary><p>A typical coaching academy might highlight Matric, FSc, ICS or entry-test preparation. Actual offerings must be verified with the academy before publishing.</p></details>
           <details><summary>How can I find out about fees and schedules?<span aria-hidden="true" class="faq-plus">+</span></summary><p>In a real deployment, the academy would provide up-to-date fees, timing and batch availability. This fictional demo intentionally does not invent them.</p></details>
-          <details><summary>Does this inquiry form send a message?<span aria-hidden="true" class="faq-plus">+</span></summary><p>No. It creates a preview in your browser and lets you copy the text. It does not transmit or save personal details.</p></details>
+          <details><summary>Does this inquiry form send a message?<span aria-hidden="true" class="faq-plus">+</span></summary><p>No. It creates a preview in your browser and lets you copy sample text. It does not transmit or save student details.</p></details>
           <details><summary>Are these teachers real academy staff?<span aria-hidden="true" class="faq-plus">+</span></summary><p>No. The Faculty section has eight fictional profile names, qualifications, experience examples and illustrative stock portraits. The names and portraits do not identify the same people. Real academy staff details and images must be approved before publication.</p></details>
+          <details><summary>Is the student portal a real account login?<span aria-hidden="true" class="faq-plus">+</span></summary><p>No. It is an interactive demonstration using fictional records, marks and fee status. It has no real logins, student database or payment system.</p></details>
+          <details><summary>Are the results and batch dates official?<span aria-hidden="true" class="faq-plus">+</span></summary><p>No. All achiever profiles, marks, dates, qualifications and batch timings are illustrative examples pending academy approval.</p></details>
           <details><summary>Can this site be adapted for a real academy?<span aria-hidden="true" class="faq-plus">+</span></summary><p>Yes. NexOrbit can customize the content, branding, contact channels and integrations after confirming the client's requirements and permissions.</p></details>
         </div>
       </div>
     </section>
 
     <section class="final-cta" aria-labelledby="final-title">
-      <div class="container final-cta-inner"><div class="final-cta-copy"><span>READY TO SEE WHAT'S POSSIBLE?</span><h2 id="final-title">Make the next step <em>simpler.</em></h2><p>Explore the pathways or try the inquiry experience above.</p></div><a href="#programs" class="button button-white">Browse programs <span aria-hidden="true">↗</span></a><div class="cta-deco" aria-hidden="true"></div></div>
+      <div class="container final-cta-inner"><div class="final-cta-copy"><span>EXPLORE THE ACADEMY EXPERIENCE</span><h2 id="final-title">Start with the <em>right direction.</em></h2><p>Browse courses, meet example faculty or preview an application.</p></div><a href="#admissions" class="button button-white">Try Admission Demo <span aria-hidden="true">↗</span></a><div class="cta-deco" aria-hidden="true"></div></div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-main">
-      <div class="footer-brand"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand-name">edu<span>bridge</span><small>ACADEMY · DEMO</small></span></a><p>A fictional academy concept created to demonstrate a modern admissions-ready website experience.</p></div>
-      <div class="footer-links"><strong>EXPLORE</strong><a href="#programs">Programs</a><a href="#approach">The experience</a><a href="#faculty">Meet the teachers</a><a href="#admissions">Admissions inquiry</a><a href="#faqs">FAQs</a></div>
-      <div class="footer-links"><strong>PROJECT</strong><span>Concept only · Lahore-inspired</span><a href="https://nexorbit.tech/" target="_blank" rel="noopener noreferrer">Made by NexOrbit ↗</a><span>Not affiliated with any real academy</span></div>
+      <div class="footer-brand"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand-name">edu<span>bridge</span><small>ACADEMY · DEMO</small></span></a><p>A fictional academy website concept: admissions, academic programs, faculty, parent portal, results and student resources — all for demonstration only.</p></div>
+      <div class="footer-links"><strong>EXPLORE</strong><a href="#programs">Courses &amp; Programs</a><a href="#faculty">Meet our Teachers</a><a href="#achievers">Sample Results</a><a href="#portal">Student Portal Demo</a><a href="#noticeboard">Notices &amp; PDFs</a><a href="#contact">Contact</a></div>
+      <div class="footer-links"><strong>PROJECT</strong><span>Fictional academy · Lahore city preview</span><a href="https://nexorbit.tech/" target="_blank" rel="noopener noreferrer">Made by NexOrbit ↗</a><span>Not affiliated with any real academy</span></div>
     </div>
     <div class="container footer-bottom"><span>© <span id="footerYear">2026</span> EduBridge Academy · Portfolio concept</span><span>Built by <a href="https://nexorbit.tech/" target="_blank" rel="noopener noreferrer">NexOrbit</a> <span aria-hidden="true">✦</span> Made for the next step</span></div>
   </footer>
 
-  <dialog class="inquiry-dialog" id="inquiryDialog" aria-labelledby="dialogTitle">
+  <dialog class="inquiry-dialog ac-modal" id="inquiryDialog" aria-labelledby="dialogTitle">
     <div class="dialog-inner">
-      <div class="dialog-top"><span class="dialog-mark" aria-hidden="true">✳</span><button type="button" id="closeDialog" class="dialog-close" aria-label="Close preview">×</button></div>
-      <span class="dialog-kicker">MESSAGE PREVIEW · DEMO</span>
-      <h2 id="dialogTitle">Your inquiry is ready to copy.</h2>
-      <p>This example stays in your browser. It has not been sent or saved.</p>
+      <div class="dialog-top"><span class="dialog-mark" aria-hidden="true">✳</span><button type="button" id="closeDialog" class="dialog-close" aria-label="Close admission preview">×</button></div>
+      <span class="dialog-kicker">APPLICATION PREVIEW · NOT SUBMITTED</span>
+      <h2 id="dialogTitle">Your sample inquiry is ready.</h2>
+      <p>This form never sends or stores data. Copy the draft if you are testing the demo.</p>
       <pre class="preview-text" id="messagePreview"></pre>
-      <div class="dialog-actions"><button type="button" class="button button-primary" id="copyMessage">Copy message <span aria-hidden="true">↗</span></button><button type="button" class="button button-outline" id="backToForm">Edit details</button></div>
-      <p class="dialog-footnote">To enable real WhatsApp/email inquiries later, add a verified academy contact and privacy notice.</p>
+      <div class="dialog-actions"><button type="button" class="button button-primary" id="copyMessage">Copy Preview <span aria-hidden="true">↗</span></button><button type="button" class="button button-outline" id="backToForm">Edit Details</button></div>
+      <p class="dialog-footnote">An actual academy requires a verified inbox, secure handling policy and consent before accepting applications.</p>
     </div>
   </dialog>
+
+  <dialog class="ac-modal ac-detail-dialog" id="courseDialog" aria-labelledby="courseDialogTitle">
+    <div class="ac-dialog-body">
+      <div class="ac-dialog-header"><span>COURSE INFORMATION · DEMO</span><button class="ac-dialog-close" type="button" data-close="courseDialog" aria-label="Close course details">×</button></div>
+      <h2 id="courseDialogTitle">Course details</h2>
+      <p id="courseDialogDesc"></p>
+      <div class="ac-dialog-meta" id="courseDialogMeta"></div>
+      <h3>Sample syllabus highlights</h3><ul id="courseSyllabus"></ul>
+      <div class="ac-fee-note"><strong>Fees: Contact academy for official quotation</strong><span>This demo deliberately does not invent course charges or promise batch availability.</span></div>
+      <button type="button" class="button ac-button-dark" id="enquireFromDialog">Ask about this course ↗</button>
+    </div>
+  </dialog>
+
+  <dialog class="ac-modal ac-portal-dialog" id="portalDialog" aria-labelledby="portalDialogTitle">
+    <div class="ac-dialog-body">
+      <div class="ac-dialog-header"><span>STUDENT / PARENT PORTAL · DEMO LOGIN</span><button class="ac-dialog-close" type="button" data-close="portalDialog" aria-label="Close portal preview">×</button></div>
+      <div class="ac-portal-dialog-top"><div><h2 id="portalDialogTitle">Student overview</h2><p>Ali Student · Grade 10 · Demo ID: ED-101</p></div><span>FICTIONAL RECORDS</span></div>
+      <div class="ac-dashboard-metrics"><div><span>Attendance rate</span><strong>92%</strong><small>Sample November 2026</small></div><div><span>Average tests</span><strong>86%</strong><small>Illustrative score</small></div><div><span>Fee status</span><strong>1 Pending</strong><small>Mock voucher only</small></div></div>
+      <div class="ac-dashboard-layout"><section class="ac-dashboard-panel"><h3>Attendance record</h3><p>Example of present/absent tracking.</p><div class="ac-attendance-grid"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><b class="present">✓</b><b class="present">✓</b><b class="present">✓</b><b class="absent">×</b><b class="present">✓</b><b class="present">✓</b><b class="present">✓</b><b class="present">✓</b><b class="present">✓</b><b class="present">✓</b></div><div class="ac-attendance-key"><span>● Present</span><span>● Absent</span></div></section>
+      <section class="ac-dashboard-panel"><h3>Weekly test progress</h3><p>Illustrative percentages (not real results).</p><div class="ac-test-chart"><div style="--p:68%"><span></span><b>W1</b><small>68%</small></div><div style="--p:78%"><span></span><b>W2</b><small>78%</small></div><div style="--p:86%"><span></span><b>W3</b><small>86%</small></div><div style="--p:92%"><span></span><b>W4</b><small>92%</small></div></div></section></div>
+      <div class="ac-dashboard-layout"><section class="ac-dashboard-panel"><h3>Report card · sample</h3><table class="ac-report-table"><thead><tr><th>Subject</th><th>Marks</th></tr></thead><tbody><tr><td>Mathematics</td><td>86 / 100</td></tr><tr><td>Physics</td><td>81 / 100</td></tr><tr><td>Chemistry</td><td>90 / 100</td></tr><tr><td>English</td><td>87 / 100</td></tr></tbody></table></section>
+      <section class="ac-dashboard-panel"><h3>Fee history · sample</h3><div class="ac-fee-record"><span>September 2026</span><b class="ac-paid">Paid (demo)</b></div><div class="ac-fee-record"><span>October 2026</span><b class="ac-paid">Paid (demo)</b></div><div class="ac-fee-record"><span>November 2026</span><b class="ac-unpaid">Unpaid (demo)</b></div><button type="button" class="ac-voucher-button" id="downloadVoucher">Download Sample Fee Voucher (PDF) ↓</button><small>No real amount, bill, bank account or payment instruction.</small></section></div>
+    </div>
+  </dialog>
+
+  <dialog class="ac-modal" id="demoClassDialog" aria-labelledby="demoClassTitle"><div class="ac-dialog-body">
+    <div class="ac-dialog-header"><span>FREE DEMO CLASS · PREVIEW</span><button class="ac-dialog-close" type="button" data-close="demoClassDialog" aria-label="Close demo class form">×</button></div>
+    <h2 id="demoClassTitle">Book a sample demo class</h2><p>Choose a subject and preferred session. This does not create an actual booking.</p>
+    <form id="demoClassForm"><div class="field"><label for="demoClassSubject">Subject</label><select id="demoClassSubject" required><option value="" disabled selected>Select a subject</option><option>Mathematics</option><option>Physics</option><option>Chemistry</option><option>English</option><option>Computer Science</option></select></div><div class="field"><label for="demoClassDate">Preferred date</label><input type="date" id="demoClassDate" required></div><button type="submit" class="button ac-button-dark">Preview Booking Request ↗</button></form>
+    <p id="demoClassResult" class="ac-demo-confirmation" role="status" hidden></p>
+  </div></dialog>
+
+  <dialog class="ac-modal" id="whatsappDialog" aria-labelledby="whatsappDialogTitle"><div class="ac-dialog-body">
+    <div class="ac-dialog-header"><span>WHATSAPP CONTACT · DEMO</span><button class="ac-dialog-close" type="button" data-close="whatsappDialog" aria-label="Close WhatsApp information">×</button></div>
+    <h2 id="whatsappDialogTitle">Let's talk about admissions.</h2><p>A real academy's verified WhatsApp Business number would open a pre-filled chat here.</p>
+    <div class="ac-wa-message" id="whatsappPreview">Assalamualaikum! I would like to know about courses, fees and admissions at EduBridge Academy.</div>
+    <button class="button ac-button-dark" type="button" id="copyWhatsAppPreview">Copy Example Message ↗</button>
+    <p class="ac-demo-confirmation">No real WhatsApp message is sent by this demo. An official number must be supplied before launch.</p>
+  </div></dialog>
+
+  <button type="button" class="ac-floating-whatsapp" id="floatingWhatsApp" aria-label="Preview WhatsApp contact (demo only)"><span class="ac-wa-icon" aria-hidden="true">✆</span><span>WhatsApp <small>DEMO</small></span></button>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
